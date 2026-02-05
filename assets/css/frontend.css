@@ -1,0 +1,117 @@
+body.lewechatfans-active {
+    overflow: hidden !important;
+    height: 100% !important;
+    width: 100% !important;
+    position: fixed !important;
+}
+
+#lewechatfans-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100vw;
+    height: 100vh;
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.95);
+    z-index: 999999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    margin: 0;
+    padding: 0;
+}
+
+.lewechatfans-modal {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    position: relative;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.lewechatfans-close {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #666;
+    line-height: 1;
+    transition: color 0.3s;
+}
+
+.lewechatfans-close:hover {
+    color: #333;
+}
+
+.lewechatfans-content {
+    text-align: center;
+}
+
+.lewechatfans-qrcode {
+    margin-bottom: 25px;
+}
+
+.lewechatfans-qrcode img {
+    max-width: 200px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.lewechatfans-form p {
+    margin: 0 0 20px;
+    color: #333;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.lewechatfans-input-group {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+#lewechatfans-code {
+    padding: 10px 15px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    width: 180px;
+    font-size: 15px;
+    transition: border-color 0.3s;
+}
+
+#lewechatfans-code:focus {
+    border-color: #1890ff;
+    outline: none;
+}
+
+#lewechatfans-submit {
+    padding: 10px 25px;
+    background-color: #1890ff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+#lewechatfans-submit:hover {
+    background-color: #40a9ff;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(24, 144, 255, 0.3);
+}
+
+#lewechatfans-submit:active {
+    transform: translateY(0);
+    box-shadow: none;
+} 
