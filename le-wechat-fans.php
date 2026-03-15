@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: LeWeChatFans
- * Plugin URI:   https://www.lezaiyun.com/933.html
+ * Plugin URI:  https://www.laojiang.me/6185.html
  * Description: WordPress自动弹出遮罩内容引流公众号私域流量插件。（公众号：老蒋朋友圈）
  * Version: 1.0.0
  * Author: 老蒋和他的小伙伴
- * Author URI: https://www.lezaiyun.com/
+ * Author URI: https://www.laojiang.me
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: lewechatfans
